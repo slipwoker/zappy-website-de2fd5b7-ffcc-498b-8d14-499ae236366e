@@ -1,0 +1,61 @@
+# עו"ד ערן פרידלנדר — Generative Engine Optimization Map
+
+> A משפטים ובריאות business.
+
+---
+
+## Pages
+
+### דף הבית
+https://-de2fd5b7.zappy5.app
+ייפוי כוח מתמשך עורך דין מומחה לליווי משפטי אישי. למדו איך לעשות ייפוי כוח מתמשך בלי בית משפט עם עו"ד ערן פרידלנדר.
+
+### אודות
+https://-de2fd5b7.zappy5.app/about
+עו״ד ערן פרידלנדר - מומחה בתחום הבריאות והמשפט, מתמחה בייפוי כוח מתמשך עורך דין וליווי משפטי אישי ומקצועי.
+
+### התהליך
+https://-de2fd5b7.zappy5.app/process
+למדו איך לעשות ייפוי כוח מתמשך בלי בית משפט עם ליווי משפטי מקצועי. תהליך פשוט, ברור ומכבד עם עו״ד ערן פרידלנדר.
+
+### שאלות נפוצות
+https://-de2fd5b7.zappy5.app/faq
+תשובות לשאלות הנפוצות ביותר על ייפוי כוח מתמשך עורך דין, כולל איך לעשות ייפוי כוח מתמשך בלי בית משפט וליווי משפטי.
+
+### צור קשר
+https://-de2fd5b7.zappy5.app/contact
+צרו קשר עם עו״ד ערן פרידלנדר לייעוץ ראשוני על ייפוי כוח מתמשך עורך דין. ליווי משפטי אישי ומקצועי בתחום הבריאות והמשפט.
+
+## Legal & Policy
+
+### Privacy Policy
+https://-de2fd5b7.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-de2fd5b7.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-de2fd5b7.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About עו"ד ערן פרידלנדר
+עו"ד ערן פרידלנדר is a business in the משפטים ובריאות industry.
+
+## Target Audience
+אנשים שכבר פנו אליי וקיבלו קישור
+
+## Industry
+משפטים ובריאות
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://-de2fd5b7.zappy5.app/sitemap.xml
+- **Robots.txt**: https://-de2fd5b7.zappy5.app/robots.txt
